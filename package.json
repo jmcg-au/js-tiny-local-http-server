@@ -1,0 +1,23 @@
+{
+  "name": "@jmcg/tiny-local-http-server",
+  "description": "Rudimentary HTTP server for serving local files via the loopback interface",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "author": {
+    "name": "John McIntyre Grimau",
+    "email": "194338419+jmcg-au@users.noreply.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jmcg-au/js-tiny-local-http-server.git"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./TinyLocalHTTPServer.js"
+  },
+  "files": [
+    "TinyLocalHTTPServer.js",
+    "main.js"
+  ],
+  "bin": "./main.js"
+}
